@@ -1,0 +1,17 @@
+{
+  "mcpServers": {
+    "ndis-database-fastmcp": {
+      "command": "/path/to/your/python/executable",
+      "args": ["-m", "ndis_mcp_server.server"],
+      "cwd": "/path/to/your/mcp_server",
+      "env": {
+        "DATABASE_URL": "postgresql://username:password@localhost:5432/database_name",
+        "LOG_LEVEL": "INFO",
+        "MCP_SERVER_NAME": "ndis-fastmcp-server",
+        "MAX_QUERY_TIMEOUT": "30",
+        "MAX_QUERIES_PER_MINUTE": "60",
+        "DEBUG_MODE": "false"
+      }
+    }
+  }
+}
