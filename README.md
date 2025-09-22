@@ -1,5 +1,12 @@
 # NDIS MCP Server
 
+![Python](https://img.shields.io/badge/python-v3.8+-blue.svg)
+![PostgreSQL](https://img.shields.io/badge/postgresql-12+-316192.svg)
+![FastAPI](https://img.shields.io/badge/FastAPI-005571?logo=fastapi)
+![AI](https://img.shields.io/badge/AI-Claude-brightgreen)
+![MCP](https://img.shields.io/badge/MCP-Server-orange)
+![Multi-Tenant](https://img.shields.io/badge/Multi--Tenant-Architecture-purple)
+
 A specialized Model Context Protocol (MCP) server designed for NDIS service providers to access their operational data through AI-powered conversations. Built with FastMCP framework, this server enables natural language queries against comprehensive NDIS databases, supporting everything from daily roster management to participant care coordination through secure, multi-tenant architecture.
 
 ## Project Overview
